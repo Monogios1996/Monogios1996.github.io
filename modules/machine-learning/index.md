@@ -1,36 +1,60 @@
 ---
 title: Machine Learning
 permalink: /modules/machine-learning/
-description: Machine Learning portfolio — practical experiments, evaluation and responsible use of data.
+description: Machine Learning e-Portfolio — University of Essex Online.
 ---
 
 # Machine Learning
 
-<p class="lead">Practical evidence and critical analysis of how datasets, modelling choices and evaluation methods affect machine-learning results.</p>
+<p class="lead">A developing record of practical machine-learning work, dataset decisions, model evaluation, teamwork, professional responsibility and critical reflection.</p>
 
-<div class="notice"><strong>Module status:</strong> In progress. The first portfolio entry is the Unit 3 practical activity on covariance, correlation and regression, added on 5 November 2026.</div>
+<div class="notice">
+<strong>Module status:</strong> In progress. Unit 3 correlation and regression evidence was recorded on 5 November 2026. Other units and the assessed projects will be added only when their original work and supporting evidence are available.<br>
+<strong>Final portfolio assessment:</strong> 40% of module mark · <strong>Due 25 January 2027, 11:55 PM</strong> · <strong>Reflection: maximum 1,000 words</strong>.
+</div>
 
-## Activity 01 — Unit 3: Correlation and regression
+## Main assessed projects
 
-Four executed Python notebooks explore covariance and Pearson correlation, simple linear regression, multiple linear regression and polynomial regression. Controlled changes test sensitivity to noise, influential observations, predictor selection and polynomial degree.
+<div class="grid">
+  <a class="card card-link" href="{{ '/modules/machine-learning/unit-06-project/' | relative_url }}"><h3>Unit 6 — Initial project / proposal</h3><p>Dataset, algorithm selection, planned evaluation, team responsibilities and the submitted design. Evidence awaiting upload.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/unit-11-project/' | relative_url }}"><h3>Unit 11 — Final project / evaluation</h3><p>Implementation, results, risks and critical comparison with the Unit 6 proposal. Evidence awaiting upload.</p></a>
+</div>
 
-<a class="button" href="{{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}">View the activity and notebooks</a>
+## Recorded work
+
+### ML-01 — Unit 3: Correlation and regression
+
+Four executed Python notebooks explore covariance and Pearson correlation, simple and multiple linear regression, and polynomial regression. Controlled experiments examine noise, influential observations, predictor selection, model complexity and extrapolation.
+
+<a class="button" href="{{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}">View Unit 3 activity and notebooks</a>
 
 ## Module portfolio
 
 <div class="grid">
-  <a class="card card-link" href="{{ '/modules/machine-learning/artefacts/' | relative_url }}"><h3>Artefact register</h3><p>The first activity and its four executable notebooks, recorded results and reproducibility evidence.</p></a>
-  <a class="card card-link" href="{{ '/modules/machine-learning/learning-log/' | relative_url }}"><h3>Learning log</h3><p>Key findings, corrections and questions arising from the practical work.</p></a>
-  <a class="card card-link" href="{{ '/modules/machine-learning/learning-outcomes/' | relative_url }}"><h3>Learning outcomes</h3><p>Evidence mapped to the two outcomes stated in the Unit 3 activity brief.</p></a>
-  <a class="card card-link" href="{{ '/modules/machine-learning/skills-development/' | relative_url }}"><h3>Skills and development</h3><p>Demonstrated techniques, limitations and specific next steps.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/unit-evidence/' | relative_url }}"><h3>Unit-by-unit evidence</h3><p>Coverage tracker for Units 1–12, distinguishing recorded from outstanding work.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/learning-outcomes/' | relative_url }}"><h3>Learning outcomes</h3><p>Evidence mapped to the four assessed module outcomes.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/artefacts/' | relative_url }}"><h3>Artefact register</h3><p>Technical exercises, notebooks, results, references and reproducibility details.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/learning-log/' | relative_url }}"><h3>Learning log</h3><p>Dated development, mistakes, limitations and the lessons from completed exercises.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/collaborative-discussions/' | relative_url }}"><h3>Collaborative discussions</h3><p>Initial posts, replies, summaries and changes in understanding.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/wiki-submissions/' | relative_url }}"><h3>Wiki contributions</h3><p>Evidence of legal, social, ethical and professional analysis, where applicable.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/team-exercises/' | relative_url }}"><h3>Team activities</h3><p>Individual contributions, role allocation and documented collaboration.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/meeting-notes/' | relative_url }}"><h3>Meeting evidence</h3><p>Actual meeting notes or documented coordination, when supplied.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/feedback/' | relative_url }}"><h3>Peer and tutor feedback</h3><p>Feedback, dates, responses and proposed or completed changes.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/skills-matrix/' | relative_url }}"><h3>Skills matrix</h3><p>Evidence-based review of technical, professional and teamwork skills.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/action-plan/' | relative_url }}"><h3>Development plan</h3><p>Clear next actions, limitations and future learning priorities.</p></a>
+  <a class="card card-link" href="{{ '/modules/machine-learning/reflection/' | relative_url }}"><h3>Final reflection</h3><p>Preparation for the assessed 1,000-word critical reflection.</p></a>
 </div>
+
+## Assessment guidance
+
+[Submission requirements and grading]({{ '/modules/machine-learning/submission-guide/' | relative_url }}) · [Existing skills-development record from Unit 3]({{ '/modules/machine-learning/skills-development/' | relative_url }})
 
 ## Evidence at a glance
 
 | Entry | Unit | Evidence | Recorded |
 |---|---|---|---|
-| ML-01 | 3 | Four notebooks with executed outputs, eight figures and numerical comparisons | 5 November 2026 |
+| ML-01 | 3 | Four executed notebooks, figures and numerical results | 5 November 2026 |
 
-The activity page distinguishes the supplied teaching examples, corrections, additional experiments and interpretation. The wider module portfolio will grow as further activities are selected.
+The portfolio will only claim original submissions, group contributions, test results and feedback once those materials are provided.
 
 [Back to Programme]({{ '/programme/' | relative_url }})

@@ -5,13 +5,50 @@ permalink: /modules/machine-learning/learning-outcomes/
 
 # Machine Learning — Learning outcomes
 
-[Module overview]({{ '/modules/machine-learning/' | relative_url }})
+[Module overview]({{ '/modules/machine-learning/' | relative_url }}) · [Unit coverage]({{ '/modules/machine-learning/unit-evidence/' | relative_url }})
 
-This mapping uses the **two outcomes stated in the supplied Unit 3 activity brief**. It does not assign invented module-wide outcome numbers or claim to reproduce the full module specification.
+The four outcomes below come from the **Machine Learning final e-Portfolio assessment brief**. The evidence map describes only material that is actually recorded, with other evidence pending.
 
-| Stated activity outcome | Relevant evidence | What it demonstrates | Limit of evidence |
-|---|---|---|---|
-| Articulate the legal, social, ethical and professional issues faced by machine learning professionals. | ML-01: professional implications, attribution, dataset provenance and limitations | Explains responsible treatment of outliers, appropriate data use, privacy considerations and the need to communicate uncertainty and avoid unsupported real-world claims | Analytical discussion of responsibilities; not a compliance audit or deployed-system assessment |
-| Understand the applicability and challenges associated with different datasets for the use of machine learning algorithms. | ML-01a–d: noise, scale, influential points, nonlinear patterns, held-out evaluation and extrapolation | Shows how data properties change association measures, fitted coefficients and predictions; distinguishes training fit from generalisation | Small demonstration datasets and limited evaluation samples; conclusions remain illustrative |
+## LO1 — Legal, social, ethical and professional responsibilities
 
-[View the activity and evidence]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }})
+**Articulate the legal, social, ethical and professional issues faced by machine learning professionals.**
+
+**Recorded:** The [Unit 3 practical exercise]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) discusses data provenance, responsible treatment of influential observations, privacy considerations, evaluation limitations and appropriate claims from small teaching datasets.
+
+**Further evidence needed:** Original discussion posts, relevant wiki contributions and analysis of professional issues in the assessed projects. The current exercise is not a legal compliance assessment.
+
+## LO2 — Dataset applicability and limitations
+
+**Understand the applicability and challenges associated with different datasets for the use of machine learning algorithms.**
+
+**Recorded:** Four Unit 3 notebooks examine noise, rescaling, nonlinear patterns, an influential observation, small sample sizes, train/test splitting, interpolation and extrapolation. These show why dataset properties and validation design affect fitted models.
+
+**Further evidence needed:** Documentation of other real datasets used throughout the module, including quality, representativeness, bias, missingness and intended application where applicable.
+
+## LO3 — Critical application of machine learning under uncertainty
+
+**Apply and critically appraise machine learning techniques to real-world problems, particularly where technical risk and uncertainty is involved.**
+
+**Recorded:** Unit 3 evidence includes covariance, correlation and regression with controlled experiments and critical evaluation of R², held-out RMSE and extrapolation. The experiments are illustrative and do not establish deployment effectiveness.
+
+**Further evidence needed:** Actual Unit 6 proposal, Unit 11 project, alternative algorithms, baseline comparisons, independently assessed outcomes, technical risks and error analysis.
+
+## LO4 — Effective virtual development teamwork
+
+**Systematically develop and implement the skills required to be an effective member of a development team in a virtual professional environment, adopting real-life perspectives on team roles and organisation.**
+
+**Recorded:** No authenticated Machine Learning team contribution or formal team record has yet been supplied.
+
+**Further evidence needed:** Individual contributions, actual team outputs, peer discussions and feedback, verified meeting/collaboration evidence, and critical reflection on team experience.
+
+## Evidence index
+
+| Evidence | Outcomes currently supported |
+|---|---|
+| [ML-01 — Unit 3 correlation and regression]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) | LO1 (discussion), LO2, LO3 |
+| [Collaborative discussions]({{ '/modules/machine-learning/collaborative-discussions/' | relative_url }}) | Pending; expected LO1, LO4 where evidenced |
+| [Unit 6 project]({{ '/modules/machine-learning/unit-06-project/' | relative_url }}) | Pending |
+| [Unit 11 project]({{ '/modules/machine-learning/unit-11-project/' | relative_url }}) | Pending |
+| [Team contributions]({{ '/modules/machine-learning/team-exercises/' | relative_url }}) | Pending; expected LO4 where evidenced |
+
+The mapping will be updated each time original student work, tutor feedback or dated evidence is added.

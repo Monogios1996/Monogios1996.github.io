@@ -9,7 +9,7 @@ description: Machine Learning e-Portfolio — University of Essex Online.
 <p class="lead">A developing record of practical machine-learning work, dataset decisions, model evaluation, teamwork, professional responsibility and critical reflection.</p>
 
 <div class="notice">
-<strong>Module status:</strong> In progress. Unit 3 correlation and regression evidence was recorded on 5 November 2026. Other units and the assessed projects will be added only when their original work and supporting evidence are available.<br>
+<strong>Module status:</strong> In progress. Unit 3 regression evidence and the Unit 5 Jaccard distance exercise are recorded. Other units and assessed projects will be added as supporting materials are provided.<br>
 <strong>Final portfolio assessment:</strong> 40% of module mark · <strong>Due 25 January 2027, 11:55 PM</strong> · <strong>Reflection: maximum 1,000 words</strong>.
 </div>
 
@@ -27,6 +27,12 @@ description: Machine Learning e-Portfolio — University of Essex Online.
 Four executed Python notebooks explore covariance and Pearson correlation, simple and multiple linear regression, and polynomial regression. Controlled experiments examine noise, influential observations, predictor selection, model complexity and extrapolation.
 
 <a class="button" href="{{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}">View Unit 3 activity and notebooks</a>
+
+### ML-02 — Unit 5: Jaccard distance and dissimilarity
+
+Worked binary encoding and Jaccard distance calculations for three illustrative records, including a discussion of assumptions, representation choices and limitations of interpreting clinical-style data.
+
+<a class="button" href="{{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }}">View Unit 5 worked calculation</a>
 
 ## Module portfolio
 
@@ -54,6 +60,7 @@ Four executed Python notebooks explore covariance and Pearson correlation, simpl
 | Entry | Unit | Evidence | Recorded |
 |---|---|---|---|
 | ML-01 | 3 | Four executed notebooks, figures and numerical results | 5 November 2026 |
+| ML-02 | 5 | Worked Jaccard distances (0.33, 0.67, 0.75) and critical interpretation | 30 November 2026 |
 
 The portfolio will only claim original submissions, group contributions, test results and feedback once those materials are provided.
 

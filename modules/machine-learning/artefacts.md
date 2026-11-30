@@ -7,6 +7,18 @@ permalink: /modules/machine-learning/artefacts/
 
 [Module overview]({{ '/modules/machine-learning/' | relative_url }})
 
+## ML-02 · Unit 5 — Jaccard distance / dissimilarity
+
+**Worked exercise · Added to portfolio 30 November 2026**
+
+[View data transformation, pairwise calculations, and critical discussion]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }})
+
+The exercise encodes six asymmetric binary features, excludes the symmetric gender category, and calculates three Jaccard distances: **Jack–Mary 0.33, Jack–Jim 0.67, Jim–Mary 0.75**. Discussion covers omitted shared zeros, feature selection, medical-data interpretation and responsible use.
+
+**Provenance:** Original problem and answer key supplied from University of Essex Online Unit 5; worked explanation prepared with AI assistance, checked against the supplied solution. No independent student submission or tutor mark is claimed.
+
+---
+
 ## ML-01 · Unit 3 — Correlation and regression
 
 **First portfolio activity · Recorded 5 November 2026**

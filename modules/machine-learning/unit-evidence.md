@@ -13,7 +13,7 @@ The assessment asks for **at least one meaningful artefact from each of Units 1�
 | 2 | Awaiting evidence | Discussion, practical task or dated learning activity |
 | 3 | **Recorded** | [ML-01: Correlation and regression — four notebooks, results and interpretation]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) |
 | 4 | Awaiting evidence | Practical task, discussion or other module artefact |
-| 5 | Awaiting evidence | Project preparation, discussion or exercise |
+| 5 | **Recorded** | [ML-02: Jaccard distance / dissimilarity — calculations and critical interpretation]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }}) |
 | 6 | Awaiting evidence | [Unit 6 project/proposal — submitted material and personal contribution]({{ '/modules/machine-learning/unit-06-project/' | relative_url }}) |
 | 7 | Awaiting evidence | Practical task, discussion, wiki or peer engagement |
 | 8 | Awaiting evidence | Practical task, discussion or model evaluation |

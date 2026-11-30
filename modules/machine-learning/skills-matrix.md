@@ -9,11 +9,11 @@ This assessment asks for professional and personal development arising from the 
 
 | Skill / capability | Starting position | Current evidence | Self-assessed development | Next step |
 |---|---|---|---|---|
-| Data preparation and provenance | To confirm | [Unit 3 data and regression exercise]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) | To assess | Document datasets and assumptions |
+| Data preparation and provenance | To confirm | [Unit 3 data and regression exercise]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) and [Unit 5 binary encoding]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }}) | To assess | Document datasets and assumptions |
 | Statistical reasoning and interpretation | To confirm | [Unit 3 controlled experiments]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) | To assess | Compare results across seeds/splits |
 | ML algorithms and model selection | To confirm | Regression methods in Unit 3; others to add | To assess | Analyse alternative algorithms |
 | Evaluation, reproducibility and risk | To confirm | Unit 3 numerical checks and fixed seeds | To assess | Extend evaluation and document uncertainty |
-| Ethical, legal and professional reasoning | To confirm | Unit 3 provenance and limitations | To assess | Add sourced discussions/wiki evidence |
+| Ethical, legal and professional reasoning | To confirm | Unit 3 provenance/limitations; Unit 5 critique of feature coding and medical-data suitability | To assess | Add sourced discussions/wiki evidence |
 | Collaboration and communication | To confirm | Awaiting team contributions and feedback | To assess | Reflect on verified team activities |
 | Critical reflection and self-management | To confirm | Awaiting personal reflection | To assess | Record decisions and feedback over time |
 

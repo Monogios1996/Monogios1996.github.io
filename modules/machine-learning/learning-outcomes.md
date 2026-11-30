@@ -15,13 +15,17 @@ The four outcomes below come from the **Machine Learning final e-Portfolio asses
 
 **Recorded:** The [Unit 3 practical exercise]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) discusses data provenance, responsible treatment of influential observations, privacy considerations, evaluation limitations and appropriate claims from small teaching datasets.
 
-**Further evidence needed:** Original discussion posts, relevant wiki contributions and analysis of professional issues in the assessed projects. The current exercise is not a legal compliance assessment.
+**Also recorded:** The [Unit 5 Jaccard exercise]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }}) distinguishes correct mathematical calculation from clinically justified use and discusses the implications of binary coding, privacy and limitations of clinical-style data.
+
+**Further evidence needed:** Original discussion posts, relevant wiki contributions and analysis of professional issues in the assessed projects. These exercises are not legal compliance assessments.
 
 ## LO2 — Dataset applicability and limitations
 
 **Understand the applicability and challenges associated with different datasets for the use of machine learning algorithms.**
 
 **Recorded:** Four Unit 3 notebooks examine noise, rescaling, nonlinear patterns, an influential observation, small sample sizes, train/test splitting, interpolation and extrapolation. These show why dataset properties and validation design affect fitted models.
+
+**Also recorded:** Unit 5 evaluates the consequences of encoding Y/P as 1, N/A as 0, excluding gender, and ignoring shared absent features in Jaccard distance.
 
 **Further evidence needed:** Documentation of other real datasets used throughout the module, including quality, representativeness, bias, missingness and intended application where applicable.
 
@@ -46,6 +50,7 @@ The four outcomes below come from the **Machine Learning final e-Portfolio asses
 | Evidence | Outcomes currently supported |
 |---|---|
 | [ML-01 — Unit 3 correlation and regression]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) | LO1 (discussion), LO2, LO3 |
+| [ML-02 — Unit 5 Jaccard distance]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }}) | LO1 (professional implications), LO2 |
 | [Collaborative discussions]({{ '/modules/machine-learning/collaborative-discussions/' | relative_url }}) | Pending; expected LO1, LO4 where evidenced |
 | [Unit 6 project]({{ '/modules/machine-learning/unit-06-project/' | relative_url }}) | Pending |
 | [Unit 11 project]({{ '/modules/machine-learning/unit-11-project/' | relative_url }}) | Pending |

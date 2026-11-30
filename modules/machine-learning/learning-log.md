@@ -7,6 +7,24 @@ permalink: /modules/machine-learning/learning-log/
 
 [Module overview]({{ '/modules/machine-learning/' | relative_url }})
 
+## 30 November 2026 · Unit 5 Jaccard distance exercise
+
+**Evidence:** [ML-02 — Jaccard distance / dissimilarity]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }})
+
+### Exercise and calculation
+
+Used the Unit 5 table for three illustrative individuals. Fever, cough and four test variables were converted to asymmetric binary features (Y/P = 1; N/A = 0), while gender was excluded. The worked pairwise Jaccard distances were **0.33 (Jack–Mary), 0.67 (Jack–Jim), and 0.75 (Jim–Mary)**, matching the module's answer key.
+
+### Critical interpretation
+
+Jaccard distance ignores joint absence of the selected features: that makes it useful where shared positive features matter more than shared negatives, but its results depend on the encoding and feature selection. Conflating coded absence with a negative test or assuming equal clinical relevance would be unsafe in a real healthcare dataset. The exercise demonstrates calculation and thoughtful interpretation, not a validated clinical application.
+
+**Evidence provenance:** Coursework question and supplied answer key; worked explanation added with AI assistance rather than an independently submitted student solution.
+
+[View Unit 5 evidence]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }})
+
+---
+
 ## 5 November 2026 · Unit 3 practical activity
 
 **Evidence:** [ML-01 — Correlation and regression]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }})

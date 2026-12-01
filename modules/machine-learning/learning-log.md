@@ -7,6 +7,22 @@ permalink: /modules/machine-learning/learning-log/
 
 [Module overview]({{ '/modules/machine-learning/' | relative_url }})
 
+## 1 December 2026 · Unit 6 K-means clustering (independent practice)
+
+**Evidence:** [ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}) — executed notebook with outputs.
+
+### Work and findings
+
+The supplementary notebook examined Iris, Wine and WeatherAUS, comparing K-means over K=2–6 and evaluating inertia and silhouette; Iris and Wine were also compared to known class labels using adjusted Rand index. At K=3 Iris reached ARI 0.6201 and 83.33% optimally matched agreement, while Wine reached ARI 0.8975 and 96.63% agreement. WeatherAUS attained its highest sampled silhouette of 0.2218 at K=2, indicating relatively weak separation.
+
+### Critical considerations
+
+Numeric variables were imputed and standardised; class labels were not used for fitting. The WeatherAUS results reflect descriptive groupings rather than rain prediction, and silhouette was assessed using a sample. The clustering results depend on preprocessing, K, feature choice and distance assumptions; a high class agreement or declining inertia alone is not proof of useful group structure.
+
+**Evidence status:** This was completed as AI-assisted independent supplementary practice. It does **not** establish seminar participation or completion of the Unit 6 assessed project. Original CSV inputs are not included with the published notebook.
+
+---
+
 ## 30 November 2026 · Unit 5 Jaccard distance exercise
 
 **Evidence:** [ML-02 — Jaccard distance / dissimilarity]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }})

@@ -9,7 +9,7 @@ description: Machine Learning e-Portfolio — University of Essex Online.
 <p class="lead">A developing record of practical machine-learning work, dataset decisions, model evaluation, teamwork, professional responsibility and critical reflection.</p>
 
 <div class="notice">
-<strong>Module status:</strong> In progress. Unit 3 regression, Unit 5 Jaccard distance and a supplementary Unit 6 K-means clustering activity are recorded. Other units and assessed projects will be added as supporting materials are provided.<br>
+<strong>Module status:</strong> In progress. Unit 3 regression, Unit 5 Jaccard distance, Unit 6 K-means clustering and Unit 7 perceptron neural-network exercises are recorded. Other units and assessed projects will be added as supporting materials are provided.<br>
 <strong>Final portfolio assessment:</strong> 40% of module mark · <strong>Due 25 January 2027, 11:55 PM</strong> · <strong>Reflection: maximum 1,000 words</strong>.
 </div>
 
@@ -40,6 +40,12 @@ Independent formative notebook covering Iris, Wine and WeatherAUS, with saved ou
 
 <a class="button" href="{{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}">View Unit 6 K-means practical</a>
 
+### ML-04 — Unit 7: Perceptrons and neural networks
+
+Three executed notebooks cover manually weighted simple perceptrons, AND-operator training and a multilayer network learning XOR with sigmoid activation. Each includes saved outputs, additional checks and critical limitations.
+
+<a class="button" href="{{ '/modules/machine-learning/activities/unit-07-perceptron-neural-networks/' | relative_url }}">View Unit 7 activity and notebooks</a>
+
 ## Module portfolio
 
 <div class="grid">
@@ -68,6 +74,7 @@ Independent formative notebook covering Iris, Wine and WeatherAUS, with saved ou
 | ML-01 | 3 | Four executed notebooks, figures and numerical results | 5 November 2026 |
 | ML-02 | 5 | Worked Jaccard distances (0.33, 0.67, 0.75) and critical interpretation | 30 November 2026 |
 | ML-03 | 6 | Executed K-means notebook, three datasets, comparisons and limitations (supplementary) | 1 December 2026 |
+| ML-04 | 7 | Three executed perceptron notebooks: step activation, AND, sigmoid MLP and XOR | 1 December 2026 |
 
 The portfolio will only claim original submissions, group contributions, test results and feedback once those materials are provided.
 

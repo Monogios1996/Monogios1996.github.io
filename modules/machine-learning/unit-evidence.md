@@ -15,7 +15,7 @@ The assessment asks for **at least one meaningful artefact from each of Units 1�
 | 4 | Awaiting evidence | Practical task, discussion or other module artefact |
 | 5 | **Recorded** | [ML-02: Jaccard distance / dissimilarity — calculations and critical interpretation]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }}) |
 | 6 | **Supplementary evidence recorded; assessed project outstanding** | [ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}); [Unit 6 project/proposal still awaiting evidence]({{ '/modules/machine-learning/unit-06-project/' | relative_url }}) |
-| 7 | Awaiting evidence | Practical task, discussion, wiki or peer engagement |
+| 7 | **Recorded** | [ML-04 — Unit 7 perceptron neural-network exercises]({{ '/modules/machine-learning/activities/unit-07-perceptron-neural-networks/' | relative_url }}); three executed notebooks with saved outputs and model limitations |
 | 8 | Awaiting evidence | Practical task, discussion or model evaluation |
 | 9 | Awaiting evidence | Practical task or ethical/professional analysis |
 | 10 | Awaiting evidence | Practical task, wiki or discussion evidence |

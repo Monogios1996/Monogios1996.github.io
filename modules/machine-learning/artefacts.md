@@ -7,6 +7,18 @@ permalink: /modules/machine-learning/artefacts/
 
 [Module overview]({{ '/modules/machine-learning/' | relative_url }})
 
+## ML-04 · Unit 7 — Perceptron exercises
+
+**Added 1 December 2026 · Unit 7 e-Portfolio formative activity**
+
+[ML-04 — Unit 7 perceptron neural-network exercises]({{ '/modules/machine-learning/activities/unit-07-perceptron-neural-networks/' | relative_url }})
+
+Three executed Jupyter notebooks with 106 saved executed code cells and no recorded cell errors: **simple perceptron** (14 cells), **AND training** (22 cells) and **sigmoid multilayer perceptron / XOR** (70 cells). The AND network and XOR network each matched all four logical examples after training; these are **training examples**, not an independent test set.
+
+**Provenance:** Adapted university-supplied teaching notebooks with AI-assisted additions, verification and reflection. Executed outputs inspected but not independently rerun during portfolio upload. HTML exports were provided but are not duplicated in the repository.
+
+---
+
 ## ML-03 · Unit 6 — K-means clustering (supplementary practical)
 
 **Added 1 December 2026 — not a seminar attendance or graded project claim**

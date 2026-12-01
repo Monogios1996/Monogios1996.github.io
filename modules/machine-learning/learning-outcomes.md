@@ -29,6 +29,8 @@ The four outcomes below come from the **Machine Learning final e-Portfolio asses
 
 **Also recorded:** [ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}) explores standardisation, imputation, category exclusion, missingness and dataset suitability across three clustering examples.
 
+**Also recorded:** [ML-04 — Unit 7 perceptron neural-network exercises]({{ '/modules/machine-learning/activities/unit-07-perceptron-neural-networks/' | relative_url }}) compare fixed manually selected weights, AND truth-table training and multilayer XOR learning, illustrating how algorithm architecture relates to the complexity and nature of the data.
+
 **Further evidence needed:** Further documented datasets, representativeness, bias and intended use in assessed projects.
 
 ## LO3 — Critical application of machine learning under uncertainty
@@ -38,6 +40,8 @@ The four outcomes below come from the **Machine Learning final e-Portfolio asses
 **Recorded:** Unit 3 evidence includes covariance, correlation and regression with controlled experiments and critical evaluation of R², held-out RMSE and extrapolation. The experiments are illustrative and do not establish deployment effectiveness.
 
 **Also recorded:** [ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}) compares cluster numbers, internal and external validity scores, and the limitations of PCA and distance-based clustering.
+
+**Also recorded:** Unit 7 demonstrates training and limitations of simple and multilayer perceptrons, with explicit distinction between logical truth-table fit and generalisation.
 
 **Further evidence needed:** Actual Unit 6 assessed proposal, Unit 11 project, baseline comparisons, independently assessed outcomes and error analysis.
 
@@ -56,6 +60,7 @@ The four outcomes below come from the **Machine Learning final e-Portfolio asses
 | [ML-01 — Unit 3 correlation and regression]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) | LO1 (discussion), LO2, LO3 |
 | [ML-02 — Unit 5 Jaccard distance]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }}) | LO1 (professional implications), LO2 |
 | [ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}) | LO2, LO3; supplementary independent practice |
+| [ML-04 — Unit 7 perceptron neural-network exercises]({{ '/modules/machine-learning/activities/unit-07-perceptron-neural-networks/' | relative_url }}) | LO2, introductory LO3 |
 | [Collaborative discussions]({{ '/modules/machine-learning/collaborative-discussions/' | relative_url }}) | Pending; expected LO1, LO4 where evidenced |
 | [Unit 6 project]({{ '/modules/machine-learning/unit-06-project/' | relative_url }}) | Pending |
 | [Unit 11 project]({{ '/modules/machine-learning/unit-11-project/' | relative_url }}) | Pending |

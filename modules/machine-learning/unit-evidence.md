@@ -14,7 +14,7 @@ The assessment asks for **at least one meaningful artefact from each of Units 1�
 | 3 | **Recorded** | [ML-01: Correlation and regression — four notebooks, results and interpretation]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) |
 | 4 | Awaiting evidence | Practical task, discussion or other module artefact |
 | 5 | **Recorded** | [ML-02: Jaccard distance / dissimilarity — calculations and critical interpretation]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }}) |
-| 6 | Awaiting evidence | [Unit 6 project/proposal — submitted material and personal contribution]({{ '/modules/machine-learning/unit-06-project/' | relative_url }}) |
+| 6 | **Supplementary evidence recorded; assessed project outstanding** | [ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}); [Unit 6 project/proposal still awaiting evidence]({{ '/modules/machine-learning/unit-06-project/' | relative_url }}) |
 | 7 | Awaiting evidence | Practical task, discussion, wiki or peer engagement |
 | 8 | Awaiting evidence | Practical task, discussion or model evaluation |
 | 9 | Awaiting evidence | Practical task or ethical/professional analysis |

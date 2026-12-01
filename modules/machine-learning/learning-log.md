@@ -7,6 +7,22 @@ permalink: /modules/machine-learning/learning-log/
 
 [Module overview]({{ '/modules/machine-learning/' | relative_url }})
 
+## 1 December 2026 · Unit 7 perceptron neural-network activity
+
+**Evidence:** [ML-04 — Unit 7 perceptron neural-network exercises]({{ '/modules/machine-learning/activities/unit-07-perceptron-neural-networks/' | relative_url }})
+
+### Work and saved results
+
+Three supplied Jupyter exercises were completed and saved: a simple weighted perceptron using a dot product and step activation, perceptron training for the AND operator, and a 2–3–1 multilayer network using sigmoid activation and backpropagation for XOR. The manually selected weights in Exercise 1 changed the binary output as expected. The AND perceptron reached weights (0.5, 0.5) and 4/4 correct truth-table predictions; the multilayer network also produced all four correct XOR outputs with training mean absolute error **0.00565196** after 400,000 epochs.
+
+### Analysis and limitations
+
+The exercise distinguishes **manual weights**, **training a linear separator**, and **learning a nonlinear function**. The AND teaching update rule is asymmetric and the training loop unbounded. XOR learning required a hidden layer in the supplied architecture, but the four observed data points provide no independent generalisation test. The learning schedule is computationally substantial and sigmoid outputs should not be assumed calibrated probabilities.
+
+**Evidence status:** The notebooks retain executed outputs from a prior ChatGPT-assisted study session. Results and code were inspected, not independently rerun during portfolio upload.
+
+---
+
 ## 1 December 2026 · Unit 6 K-means clustering (independent practice)
 
 **Evidence:** [ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}) — executed notebook with outputs.

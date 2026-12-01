@@ -7,6 +7,18 @@ permalink: /modules/machine-learning/artefacts/
 
 [Module overview]({{ '/modules/machine-learning/' | relative_url }})
 
+## ML-03 · Unit 6 — K-means clustering (supplementary practical)
+
+**Added 1 December 2026 — not a seminar attendance or graded project claim**
+
+[ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }})
+
+Executed Jupyter notebook covers Iris (150 records), Wine (178) and WeatherAUS (145,207 retained after dropping 253 empty-feature rows), using standardisation, K=2–6, inertia, silhouette, ARI and PCA visualisation. The source CSVs are required for reruns but not included with the uploaded notebook. Completed with AI assistance; saved execution outputs retained.
+
+[Notebook on GitHub](https://github.com/Monogios1996/Monogios1996.github.io/blob/main/modules/machine-learning/evidence/unit-06/Unit_6_K_Means_Completed.ipynb)
+
+---
+
 ## ML-02 · Unit 5 — Jaccard distance / dissimilarity
 
 **Worked exercise · Added to portfolio 30 November 2026**

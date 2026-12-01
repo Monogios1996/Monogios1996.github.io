@@ -27,7 +27,9 @@ The four outcomes below come from the **Machine Learning final e-Portfolio asses
 
 **Also recorded:** Unit 5 evaluates the consequences of encoding Y/P as 1, N/A as 0, excluding gender, and ignoring shared absent features in Jaccard distance.
 
-**Further evidence needed:** Documentation of other real datasets used throughout the module, including quality, representativeness, bias, missingness and intended application where applicable.
+**Also recorded:** [ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}) explores standardisation, imputation, category exclusion, missingness and dataset suitability across three clustering examples.
+
+**Further evidence needed:** Further documented datasets, representativeness, bias and intended use in assessed projects.
 
 ## LO3 — Critical application of machine learning under uncertainty
 
@@ -35,7 +37,9 @@ The four outcomes below come from the **Machine Learning final e-Portfolio asses
 
 **Recorded:** Unit 3 evidence includes covariance, correlation and regression with controlled experiments and critical evaluation of R², held-out RMSE and extrapolation. The experiments are illustrative and do not establish deployment effectiveness.
 
-**Further evidence needed:** Actual Unit 6 proposal, Unit 11 project, alternative algorithms, baseline comparisons, independently assessed outcomes, technical risks and error analysis.
+**Also recorded:** [ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}) compares cluster numbers, internal and external validity scores, and the limitations of PCA and distance-based clustering.
+
+**Further evidence needed:** Actual Unit 6 assessed proposal, Unit 11 project, baseline comparisons, independently assessed outcomes and error analysis.
 
 ## LO4 — Effective virtual development teamwork
 
@@ -51,6 +55,7 @@ The four outcomes below come from the **Machine Learning final e-Portfolio asses
 |---|---|
 | [ML-01 — Unit 3 correlation and regression]({{ '/modules/machine-learning/activities/unit-03-correlation-regression/' | relative_url }}) | LO1 (discussion), LO2, LO3 |
 | [ML-02 — Unit 5 Jaccard distance]({{ '/modules/machine-learning/activities/unit-05-jaccard-distance/' | relative_url }}) | LO1 (professional implications), LO2 |
+| [ML-03 — K-means clustering (Iris, Wine and WeatherAUS)]({{ '/modules/machine-learning/activities/unit-06-k-means-clustering/' | relative_url }}) | LO2, LO3; supplementary independent practice |
 | [Collaborative discussions]({{ '/modules/machine-learning/collaborative-discussions/' | relative_url }}) | Pending; expected LO1, LO4 where evidenced |
 | [Unit 6 project]({{ '/modules/machine-learning/unit-06-project/' | relative_url }}) | Pending |
 | [Unit 11 project]({{ '/modules/machine-learning/unit-11-project/' | relative_url }}) | Pending |
